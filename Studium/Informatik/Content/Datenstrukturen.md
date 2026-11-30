@@ -88,4 +88,32 @@
 	- *Listen:* 500.000 Zugriffe (Mittelwert).
 	- *Baum (Verzweigungsfaktor = 2):* 30 Zugriffe.
 - Automatische Sortierung möglich.
-- 
+- Unveränderbare Unterbäume können gemeinsam genutzt werden.
+### Operationen
+- Wert hinzufügen, ggf. Knoten aufteilen.
+- Wert löschen, ggf. Knoten zusammenfassen.
+- Alle Werte traversieren.
+- Wert suchen -> Werte sollten geordnet sein.
+### Binärbäume
+- Geordneter, 2-ärer Baum.
+- Hauptspeicherdatenstruktur.
+- Vereint Vorteile von Feldern & Listen.
+- Wahl zwischen "linkem" & "rechtem" Unterbaum.
+=> *Ein binärer Baum ist entweder die Wurzel eines anderen binären Baumes oder ein äußerer Knoten.*
+#### Traversieren von Binärbäumen
+- *Pre-order:* Erst die Wurzel, dann den vollständigen linken Baum, dann den vollständigen rechten Baum.
+- *In-order:* Erst den vollständigen linken Baum, dann die Wurzel, dann den vollständigen rechten Baum.
+- *Post-order:* Erst den vollständigen linken Baum, dann den vollständigen rechten Baum, dann die Wurzel.
+- *Pro Ebene*.
+## Probleme
+- Bäume können zu Listen *degenerieren*.
+- Unausgeglichene, "schiefe" Bäume.
+- N-äre Bäume im Hauptspeicher nur für kleine $N$.
+## Graphen
+- Menge $K$ von Knoten, Menge $E$ von Kanten.
+	- $E \subseteq (K \times K)$, d.h. $e \in E \implies e = (u, v) \land (v, u), \in K$.
+- *Ungerichtet:* $(u,v) \in E \implies (u,v) \in E$.
+- *Gerichtet:* Es gibt $u, v \in K$ mit: $(u,v) \in E \land (v,u) \notin E$.
+- *Azyklisch:* Keine Schleifen.
+- *Gerichteter*, *azyklischer* Graph entspricht *Baum*, bei dem jeder Knoten mehr als einen direkten Vorgänger besitzen kann.
+# Abstrakte Datenstrukturen
