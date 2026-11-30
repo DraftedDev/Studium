@@ -65,4 +65,7 @@ $$
 => $f(x_{0}) \leq f(x)$ f.a. $x \in I$ (Minimum)
 => $f(x_{0}) \geq f(x)$ f.a. $x \in I$ (Maximum)
 
-**Satz:** Ist $f(x)$ differenzierbar
+**Satz:** Ist $f(x)$ differenzierbar mit lokalem Min/Max in $x_{0}$ => $f'(x_{0}) = 0$:
+1. Falls $f''(x_{0}) > 0$ => lokales Minimum in $x_{0}$.
+2. Falls $f''(x_{0})$ < 0 => lokales Maximum in $x_{0}$.
+3. Falls $f''(x_{0}) = 0$ => Keine Aussage.
