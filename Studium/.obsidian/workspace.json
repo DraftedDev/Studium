@@ -13,12 +13,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mathe/Content/Differentialrechnung.md",
+                "file": "Informatik/Content/Datenstrukturen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Differentialrechnung"
+              "title": "Datenstrukturen"
+            }
+          }
+        ]
+      },
+      {
+        "id": "1dc0d7ec8b0131a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abb9ff52a13fa2c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Informatik/Notes/Notes - 11-19-2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Notes - 11-19-2026"
             }
           }
         ]
@@ -93,8 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 292.63584899902344,
-    "collapsed": true
+    "width": 292.63584899902344
   },
   "right": {
     "id": "7a3ad9e6d4410e2a",
@@ -216,8 +235,12 @@
   },
   "active": "fb9fd48ce24425ee",
   "lastOpenFiles": [
-    "Mathe/Content/Basics/Reelle Funktionen.md",
+    "Informatik/Notes/Notes - 11-19-2026.md",
+    "Informatik/Content/Datenstrukturen.md",
+    "Informatik/Content/Rechnerarchitektur.md",
+    "Informatik/Content/Automatentheorie.md",
     "Mathe/Content/Differentialrechnung.md",
+    "Mathe/Content/Basics/Reelle Funktionen.md",
     "Mathe/Content/Basics/Ungleichungen & Beträge.md",
     "Mathe/Content/Basics/Trigonometrische Funktionen.md",
     "Mathe/Formelsammlung.pdf",
@@ -227,18 +250,14 @@
     "Mathe/Content/Folgen & Konvergenz.md",
     "Mathe/Assets/Reelle Funktionen-1794828640726.webp",
     "Einführung KI/Tasks/Team-Projekt/Hausarbeit.md",
-    "Informatik/Notes/Notes - 11-19-2026.md",
     "Informatik/Notes/Notes - 26.11.2026.md",
     "Einführung KI/Assets/Notes - 11-19-2026-1795680950781.webp",
-    "Informatik/Content/Datenstrukturen.md",
     "Informatik/Notes/Notes - 11-12-2026.md",
     "Informatik/Content/Zahlensysteme & Operationen.md",
-    "Informatik/Content/Rechnerarchitektur.md",
     "Informatik/Content/Netzwerkarchitektur.md",
     "Informatik/Content/Nachrichten & Kodierung.md",
     "Informatik/Content/Informatik & Modelle.md",
     "Informatik/Content/Geschichte der Computer.md",
-    "Informatik/Content/Automatentheorie.md",
     "Informatik/Notes/Notes - 11-05-2026.md",
     "Allgemein/Noten.md",
     "Einführung KI/Tasks/Team-Projekt/Exposé.md",

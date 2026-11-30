@@ -60,3 +60,32 @@
 - **Ein- & Ausgabe:** Textanalyse, Textsynthese.
 - **Technische Grundlagen:** Listen, Felder, Arrays.
 - *Fest* Länge oder *variable* Länge.
+## Bäume
+- Ein *Baum* ist eine nicht-leere Menge von *Knoten* & eine Menge von *Kanten*, die gewisse Bedingungen erfüllen.
+- *Knoten:* Objekt, das eine Identität besitzt & dem weitere Informationen zugeordnet werden können.
+- *Kante:* Eine Verbindung zwischen zwei (unterschiedlichen) Knoten.
+- *Pfad:* Eine Folge von unterschiedlichen Knoten, die durch Kanten verbunden sind.
+- *Wurzel:* Startknoten des Baums ohne Vorgänger.
+- *Blattknoten:* Ein Knoten ungleich der Wurzel, der mit genau einem anderen Knoten verbunden ist.
+- *Innerer Knoten:* Ein Knoten, der kein Blattknoten ist.
+- *Ebene:* Länge des Pfades zur Wurzel.
+- *Pfadlänge:* Summe der Ebenen aller Knoten.
+- Sei $X$ die Ebene eines Knoten $K$ ungleich der Wurzel:
+	- Dann gibt es genau einen Knoten der Ebene $X-1$ der mit $K$ verbunden ist. Dieser Knoten heißt *direkter Knoten von $K$* (auch: *parent*).
+	- Knoten der Ebene $X+1$, die mit $K$ verbunden sind, heißen *direkte Nachfolger von $K$* (auch: *children*).
+	- Knoten der Ebene $X$, die den gleichen direkten Vorgänger wie $K$ besitzen, heißen *Geschwisterknoten* von $K$.
+	- Sei $0 < N \leq X$ eine ganze Zahl. Jeder Knoten der Ebene $X-N$ mit einem Pfad zum Knoten $K$ heißt *Vorgänger von $K$*. Diese Menge enthält genau $X$ Knoten.
+	- Sei $N > 0$ eine ganze Zahl. Jeder Knoten der Ebene $X+1$ mit einem Pfad zum Knoten $K$ heißt *Nachfolger von $K$*.
+- Der *Verzweigungsfaktor eines Knoten* ist die Anzahl seiner direkten Nachfolger.
+- Der *Verzweigungsfaktor eines Baumes* ist das maximale Verzweigungsfaktor seiner Knoten.
+- Jeder Knoten ist Wurzel eines *Unterbaumes*, der aus ihm & seinen Nachfolgern besteht.
+- Ein *Wald* ist eine disjunkte Menge von Bäumen.
+- Ein *geordneter Baum* ist ein Baum, bei dem die Reihenfolge der direkten Nachfolger festgelegt ist.
+- Ein *N-ärer Baum* ist ein geordneter Baum, bei dem jeder Knoten nur eine bestimmte maximale $N$ von direkten Nachfolgern haben darf.
+### Vorteile
+- Schneller Zugriff auch bei großen Datenmengen.
+- Beispiel: 1.000.000 Daten:
+	- *Listen:* 500.000 Zugriffe (Mittelwert).
+	- *Baum (Verzweigungsfaktor = 2):* 30 Zugriffe.
+- Automatische Sortierung möglich.
+- 
