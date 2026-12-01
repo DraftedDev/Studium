@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arbeitstechniken/Notes/Präsentation.md",
+                "file": "Einführung KI/Tasks/Team-Projekt/Hausarbeit.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Präsentation"
+              "title": "Hausarbeit"
             }
           }
         ]
@@ -215,8 +215,8 @@
   },
   "active": "fb9fd48ce24425ee",
   "lastOpenFiles": [
-    "Allgemein/Nachhilfe.md",
     "Arbeitstechniken/Notes/Präsentation.md",
+    "Allgemein/Nachhilfe.md",
     "Allgemein/Noten.md",
     "Informatik/Content/Datenstrukturen.md",
     "Informatik/Notes/Notes - 11-19-2026.md",
