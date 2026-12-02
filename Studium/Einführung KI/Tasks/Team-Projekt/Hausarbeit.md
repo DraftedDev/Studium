@@ -24,6 +24,9 @@ _Die Verantwortung für den Inhalt und die Interpretation der Ergebnisse liegt v
 Hinweis: Es findet jeweils eine Plagiats- und KI-Überprüfung nach neuesten technologischen Methoden statt.
 
 Dateinamen: `<AufgabeNr>_<Kurztitel>_<Nachnamen Liste>.<ext>`
+# Quellen
+- https://www.essra.org.cn/upload/202105/The%20Atlas%20of%20AI%20Power,%20Politics,%20and%20the%20Planetary%20Costs%20of%20Artificial%20Intelligence.pdf
+- https://arxiv.org/abs/2407.14933
 # Struktur
 1. Deckblatt (inkl. Modul-Einleitung KI, HS Heilbronn, Thema B01, Team).
 2. Inhaltsverzeichnis.
