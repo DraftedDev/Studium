@@ -1,3 +1,29 @@
+# Aufgabenstellung
+(IM APA STIL!!!)
+Hier finden Sie zum entsprechenden Zeitpunkt das Buchungsportal, um die teambezogene Aufgabe zu buchen.  
+Bevorzugt sind 3er Teams, wenn es nicht passt sind 2er Teams möglich  
+  
+Jedes Team: wählen Sie hierzu **eine verantwortliche Person** im Team, die für Sie buchen soll!  
+  
+In der Ausarbeitung müssen Sie die Kapitel (oder Seiten) kenntlich machen, welches Teammitglied dies hauptsächlich bearbeitet hat. Achten Sie auf eine Gleichverteilung. 
+
+**/WICHTIG:**  
+(1) Vergessen Sie die **Eidesstattliche Erklärung** nicht.  
+(2) Fügen Sie der Erklärung in irgendeiner Form den Abschnitt zu Sprachmodellen/LLMs hinzu - sofern genutzt:
+
+_Diese Hausarbeit wurde unter Verwendung verschiedener Hilfsmittel erstellt, einschließlich der Nutzung von vortrainierten Sprachmodellen wie GPT-4. Textabschnitte, die von einem Sprachmodell erzeugt wurden, sind entsprechend gekennzeichnet und am Ende dieser Arbeit aufgeführt. Die verwendeten Hilfsmittel umfassen:_
+
+- _Vortrainierte Sprachmodelle (z.B. GPT-4, GPT-5, ..., Copilot u.s.w.)_
+- _Fachliteratur und wissenschaftliche Artikel_
+- _Eigene Analysen und Interpretationen_
+
+_Die Verantwortung für den Inhalt und die Interpretation der Ergebnisse liegt vollständig bei mir als Autor dieser Arbeit._
+
+(3) Listen Sie hier im Anschluss die Seiten auf, die Sie mittels Sprachmodellen erstellt oder größtenteils modifiziert haben bzw. nutzen Sie die in der Präsentation vorgestellte tabellarische Übersicht. 
+
+Hinweis: Es findet jeweils eine Plagiats- und KI-Überprüfung nach neuesten technologischen Methoden statt.
+
+Dateinamen: `<AufgabeNr>_<Kurztitel>_<Nachnamen Liste>.<ext>`
 # Struktur
 1. Deckblatt (inkl. Modul-Einleitung KI, HS Heilbronn, Thema B01, Team).
 2. Inhaltsverzeichnis.
