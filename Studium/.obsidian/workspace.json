@@ -75,7 +75,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Graph",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -236,11 +236,11 @@
   "active": "c5685a0fd253d98a",
   "lastOpenFiles": [
     "Informatik/Notes/Notes - 11-19-2026.md",
+    "Informatik/Content/Datenstrukturen.md",
     "Informatik/Notes/Notes - 12-03-2026.md",
     "Informatik/Assets/Notes - 12-03-2026-1796289187319.webp",
     "Informatik/Assets/Notes - 12-03-2026-1796289112079.webp",
     "Informatik/Assets/Notes - 12-03-2026-1796283129296.webp",
-    "Informatik/Content/Datenstrukturen.md",
     "Informatik/Content/Automatentheorie.md",
     "Informatik/Content/Netzwerkarchitektur.md",
     "Einführung KI/Tasks/Team-Projekt/Hausarbeit.md",

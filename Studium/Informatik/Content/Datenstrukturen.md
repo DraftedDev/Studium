@@ -120,14 +120,61 @@
 ## Menge
 - Sammlung von Werten, bei der es nicht auf die Reihenfolge ankommt & jeder Wert *einmal* vorkommt.
 - **Operationen:**
-	- Wert hinzufügen.
+	- Wert *hinzufügen*.
 	- Anfrage, ob Wert für Menge enthalten ist.
-	- Wert aus Menge entfernen.
+	- Wert aus Menge *entfernen*.
 	- Vereinigungs-, Durchschnitts-, Differenz-, ..., Menge.
 ### Realisierung
-- Feld, Liste, Baum, bei der jeder Wert einmal vorkommt.
-- Set mit Hashing.
+- Feld, Liste, Baum, bei der jeder Wert *einmal* vorkommt.
+- *Set* mit Hashing.
 ## Abbildung
 - Aus Werten einer Ausgangsmenge möchte man eindeutig Werte einer "Bildmenge" ermitteln.
 - **Operationen:**
-	- 
+	- Wert aus Ausgangsmenge einem Wert aus Bildmenge *zuordnen* (gleicher Ausgangswert überschreibt frühere Zuweisung).
+	- Gibt es Zuweisung für einen bestimmten Ausgangswert?
+	- Menge aller Ausgangswerte ermitteln.
+### Realisierung
+- Feld, Liste oder Baum von *Paarwerten*, bei denen das erste Element des Paars nicht doppelt vorkommen darf.
+- Paar von Felder/Listen, wobei das erste Element als Menge genutzt wird.
+- *Funktion* in einer Programmiersprache.
+## Multi-Menge
+- *Sammlung* von Werten, bei der es nicht auf die Reihenfolge ankommt & jeder Wert *mehrmals* vorkommen kann.
+- **Operationen:**
+	- Wert *hinzufügen*.
+	- *Abfrage*, wie oft Wert in Menge enthalten.
+	- Wert aus Menge *entfernen*.
+	- Über Werte einer Menge *iterieren*.
+### Realisierung
+- Abbildung von Werten auf *ganze*, *positive* Zahlen.
+- Feld oder Liste von Werten.
+- Feld oder Liste von Paaren, wobei Wert nur *einmal* vorkommt.
+- *Baum* von Paaren, wobei nur nach Wert gesucht wird.
+## Relation
+- Beliebige Beziehungen zwischen *zwei* oder *mehr* Werten aus unterschiedlichen Mengen.
+- Allgemeiner als Abbildung; Grundlagen von *SQL*.
+- Mathematisch eine Menge von *Tupeln*.
+- **Operationen:**
+	- Tupel *hinzufügen*, Tupel *löschen* (wie Menge).
+	- Neue Relation, bei der mind. eine Tupelposition entfernt wurde -> *Projektion*.
+	- (Teil-)Relation, bei der mind. ein Tupelelement einen bestimmten Wert besitzt -> *Selektion*.
+	- Indirekte Beziehungen ermitteln.
+### Realisierung
+- Menge von Tupeln.
+- Feld oder Liste von Tupeln.
+- Graphen.
+## Graph
+- Definition siehe **Graph**.
+- **Operationen:**
+	- Knoten *hinzufügen*, *abfragen*, *löschen*.
+	- Menge der Kanten eines Knoten.
+	- Alle Knote aufzählen.
+### Realisierung
+- Menge von Kanten.
+- Menge von Knoten & Kanten.
+- Verknüpfte Tupel, verkette Speicherung.
+# Zusammengesetzte Datenstrukturen
+## Summentypen
+- Datenstrukturen, deren Anzahl sich aus der Summe der möglichen Einselzahlen zusammensetzt.
+- Vereinigungsmenge der einzelnen Datenstrukturen.
+## Aufzählen (Werte)
+- Die möglichen Werte werden explizit aufgezählt
