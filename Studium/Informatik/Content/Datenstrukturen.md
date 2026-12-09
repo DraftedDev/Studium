@@ -117,3 +117,12 @@
 - *Azyklisch:* Keine Schleifen.
 - *Gerichteter*, *azyklischer* Graph entspricht *Baum*, bei dem jeder Knoten mehr als einen direkten Vorgänger besitzen kann.
 # Abstrakte Datenstrukturen
+## Menge
+- Sammlung von Werten, bei der es nicht auf die Reihenfolge ankommt & jeder Wert *einmal* vorkommt.
+- **Operationen:**
+	- Wert hinzufügen.
+	- Anfrage, ob Wert für Menge enthalten ist.
+	- Wert aus Menge entfernen.
+	- Vereinigungs-, Durchschnitts-, Differenz-, ..., Menge.
+## Realisierung
+- 
