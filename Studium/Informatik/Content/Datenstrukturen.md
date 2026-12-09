@@ -124,5 +124,10 @@
 	- Anfrage, ob Wert für Menge enthalten ist.
 	- Wert aus Menge entfernen.
 	- Vereinigungs-, Durchschnitts-, Differenz-, ..., Menge.
-## Realisierung
-- 
+### Realisierung
+- Feld, Liste, Baum, bei der jeder Wert einmal vorkommt.
+- Set mit Hashing.
+## Abbildung
+- Aus Werten einer Ausgangsmenge möchte man eindeutig Werte einer "Bildmenge" ermitteln.
+- **Operationen:**
+	- 
