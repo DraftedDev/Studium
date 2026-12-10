@@ -177,4 +177,10 @@
 - Datenstrukturen, deren Anzahl sich aus der Summe der möglichen Einselzahlen zusammensetzt.
 - Vereinigungsmenge der einzelnen Datenstrukturen.
 ## Aufzählen (Werte)
-- Die möglichen Werte werden explizit aufgezählt
+- Die möglichen Werte werden explizit *aufgezählt* & bilden eine eigene Datenstruktur.
+- *Beispiel:* Enums.
+## Aufzählungen (Datenstrukturen)
+- Anstelle der möglichen Werte werden die alternativen Datenstrukturen aufgezählt.
+- *Beispiel:* Ein Baum ist entweder leer oder ein Verbund aus Wert, linkem & rechtem Knoten.
+- Ist eine Verallgemeinerung der Aufzählung von Werten.
+- *Beispiel:* Unions.
