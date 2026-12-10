@@ -4,41 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8baa3a4bab53ce9e",
+        "id": "afeaed478430dfc4",
         "type": "tabs",
         "children": [
           {
-            "id": "c5685a0fd253d98a",
+            "id": "6d9e4301be6c3d8f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Informatik/Content/Datenstrukturen.md",
+                "file": "Informatik/Notes/Notes - 12.10.2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Datenstrukturen"
-            }
-          }
-        ]
-      },
-      {
-        "id": "eb986a5ad33369e7",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "d9682ef69ef3dc61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Informatik/Notes/Notes - 11-19-2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Notes - 11-19-2026"
+              "title": "Notes - 12.10.2026"
             }
           }
         ]
@@ -233,11 +213,12 @@
       "obsidian-trash-explorer:Open trash explorer": false
     }
   },
-  "active": "c5685a0fd253d98a",
+  "active": "6d9e4301be6c3d8f",
   "lastOpenFiles": [
-    "Informatik/Notes/Notes - 11-19-2026.md",
-    "Informatik/Content/Datenstrukturen.md",
     "Informatik/Notes/Notes - 12-03-2026.md",
+    "Informatik/Notes/Notes - 12.10.2026.md",
+    "Informatik/Content/Datenstrukturen.md",
+    "Informatik/Notes/Notes - 11-19-2026.md",
     "Informatik/Assets/Notes - 12-03-2026-1796289187319.webp",
     "Informatik/Assets/Notes - 12-03-2026-1796289112079.webp",
     "Informatik/Assets/Notes - 12-03-2026-1796283129296.webp",
