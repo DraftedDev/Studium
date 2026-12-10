@@ -33,3 +33,12 @@
 - Interpreter Software muss zur Laufzeit zur Verfügung stehen.
 - Während der Laufzeit kann das Programm überwacht und ggf. geändert werden.
 - Vorgehen entspricht grob dem Simultandolmetscher.
+## Compiler
+- Analysieren das ganze Programm und übertragen es vor Ausführung in Gänze in Maschinensprache.
+- Ergebnis ist ein ausführbares Programm.
+- Kann beliebig oft ohne Neuübersetzung ausgeführt werden.
+- Compiler-Software muss nur zu Übersetzungszeit verfügbar sein, nicht nur Laufzeit.
+- Aufwand bis zum Start höher.
+- Keine Änderung nach Übersetzung möglich.
+	- CPU muss vor der Ausführung bekannt sein.
+- Grob: Übersetzer, z.B. für Bücher.
