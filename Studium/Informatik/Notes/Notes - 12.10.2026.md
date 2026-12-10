@@ -78,3 +78,32 @@
 - Verhaltensbeschreibung ist häufig prozedural.
 	- Es gibt Sprachen, die durchgehend auf Objekte und Nachrichten setzen.
 	- (Nachricht ist das wichtigere Konzept).
+- Beispiele:
+	- C++: Hybrid für systemnahe und anwendungsorientierte Programmierung.
+	- Java: eigene Plattform, ursprünglich für Set-Top-Boxen.
+	- Python: Erweiterung um Klassen und Objekte.
+### Deklarative Sprachen
+- Es wird nicht mehr spezifiziert, welche Befehle ausführen sind ("wie").
+- Es wird spezifiziert, die das Ergebnis aussehen soll.
+- System entscheidet über Reihenfolgen selbst:
+	- automatische Nebenläufigkeit, Parallelität.
+	- Lazy Evaluation möglich.
+- Varianten:
+	- Funktionale/applikative Sprachen.
+	- Prädikative (Logik-)Sprachen.
+- Auch wenn es keine vollwertigen Programmiersprachen sind: HTML und SQL.
+### Funktionale Sprachen
+- Alles ist eine Funktion:
+	- Basieren auf dem Lambda-Kalkül von Alonzo Curch.
+- Funktionen besitzen Parameter und liefern Rückgabewerte.
+	- ...die selbst wieder Funktionen sein können/sind.
+- Eine Funktion liefert bei Aufruf reproduzierbar den gleichen Wert.
+	- Keine Seiteneffekte (-> imperative Sprachen).
+- Funktionen können sich selbst (ggf. indirekt) aufrufen: Rekursion.
+- Eine reine funktionale Sprache kann es nicht geben: I/O ist Seiteneffekt.
+- Beispiele: 
+	- Haskell: möglichst rein funktionale Sprache.
+	- LISP: alles ist eine Liste, die auch als Funktionsaufruf intepretiert werden kann.
+	- ML (Meta Language): Beweisbarkeit.
+		- O'Caml (Objective Categorical Abstract Machine + ML): Modularisierung, Objekte.
+	- Scala: Java mit Funktionen als normale Werte.
