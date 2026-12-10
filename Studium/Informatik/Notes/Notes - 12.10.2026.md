@@ -14,3 +14,22 @@
 - Kann CPU voll ausnutzen.
 - Übertragbarkeit auf andere CPU-Familien frag-würdig.
 - Fehlende Befehle müssen nachgebildet werden, z.B. fehlende Multiplikation.
+### Problemorientierte Sprachen
+- Unabhängig von der CPU.
+- An menschlichen Denk- und Ausdrucksweise angepasst.
+- Zum Beispiel: mathematische Formeln.
+- Zum Beispiel: Formulierung von Datenstrukturen/Aufbau von Daten.
+- Müssen in maschinennahe Sprache übertragen werden.
+	- Beispiel: Auflösung der Reihenfolge `a = b + c * d`.
+- Siehe Automaten und formale Sprachen.
+- Zwei Arten der Übersetzung:
+	- Interpreter.
+	- Compiler.
+## Interpreter
+- Erkennen den nächsten Befehl und bringen diesen unmittelbar zur Ausführung.
+- Etwas komplizierter bei Verzweigungen.
+	- Verändern den nächsten Befehl.
+- Bei Schleifen ineffizient.
+- Interpreter Software muss zur Laufzeit zur Verfügung stehen.
+- Während der Laufzeit kann das Programm überwacht und ggf. geändert werden.
+- Vorgehen entspricht grob dem Simultandolmetscher.
