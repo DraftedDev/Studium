@@ -25,7 +25,7 @@
 - Zwei Arten der Übersetzung:
 	- Interpreter.
 	- Compiler.
-## Interpreter
+### Interpreter
 - Erkennen den nächsten Befehl und bringen diesen unmittelbar zur Ausführung.
 - Etwas komplizierter bei Verzweigungen.
 	- Verändern den nächsten Befehl.
@@ -33,7 +33,7 @@
 - Interpreter Software muss zur Laufzeit zur Verfügung stehen.
 - Während der Laufzeit kann das Programm überwacht und ggf. geändert werden.
 - Vorgehen entspricht grob dem Simultandolmetscher.
-## Compiler
+### Compiler
 - Analysieren das ganze Programm und übertragen es vor Ausführung in Gänze in Maschinensprache.
 - Ergebnis ist ein ausführbares Programm.
 - Kann beliebig oft ohne Neuübersetzung ausgeführt werden.
@@ -42,3 +42,28 @@
 - Keine Änderung nach Übersetzung möglich.
 	- CPU muss vor der Ausführung bekannt sein.
 - Grob: Übersetzer, z.B. für Bücher.
+### Mischformen
+- Sprache wird durch einen Compiler in eine fiktive Maschinensprache übersetzt, die dann interpretiert wird.
+	- z.B. Java -> Byte Code der JVM.
+	- z.B. Python -> Byte Code.
+- JVM kann interpretiert und/oder compiliert werden.
+	- Häufig benutzter Byte-Code wird compiliert.
+- Aus dem zu interpretierendem Programm wird ein spezieller abgeleitet.
+	- z.B. PyPy.
+## Sprachen
+### Imperative Sprachen
+- Programm ist Sequenz von einzeln ausführbaren Befehlen.
+- Orientiert sich an von Neumann Architektur.
+- Speicher -> Variablen.
+- Verzweigung zunächst wie bei der CPU. goto.
+	- Später: strukturierte, problemorientierte Verzweigungen: if, while.
+- Zusammenfassung von Befehlen: Prozedur.
+	- -> prozedurale Sprachen.
+	- Parametrisierung.
+	- Funktionsprozeduren.
+- Fokus auf Änderungen des expliziten Zustands / "Side-Effects".
+- Beispiele:
+	- FORTRAN für numerische Anwendungen.
+	- COBOL für kaufmännische Anwendungen.
+	- ALGOL für (rekursive) Algorithmen.
+	- PL/1 als Vereinigung von FORTRAN, COBO
