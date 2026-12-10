@@ -51,7 +51,7 @@
 - Aus dem zu interpretierendem Programm wird ein spezieller abgeleitet.
 	- z.B. PyPy.
 ## Sprachen
-### Imperative Sprachen
+### Imperative/Prozedurale Sprachen
 - Programm ist Sequenz von einzeln ausführbaren Befehlen.
 - Orientiert sich an von Neumann Architektur.
 - Speicher -> Variablen.
@@ -66,4 +66,15 @@
 	- FORTRAN für numerische Anwendungen.
 	- COBOL für kaufmännische Anwendungen.
 	- ALGOL für (rekursive) Algorithmen.
-	- PL/1 als Vereinigung von FORTRAN, COBO
+	- PL/1 als Vereinigung von FORTRAN, COBOL (und ALGOL).
+	- C für portable systemnahe Software, ursprünglich Unix.
+	- Pascal als Lehrsprache.
+### Objektorientierte Sprachen
+- Ursprüngliches Ziel: Realisierung von Simulationen.
+- Idee: Objekte, die sich gegenseitig Nachrichten senden und die bei Empfang einer Nachricht "reagieren".
+- Frage: Ist das Verhalten der Objekte objektspezifisch oder gibt es Gemeinsamkeiten mehrerer Objekte.
+	- Objektspezifisch -> Verhalten muss repliziert werden können.
+	- Gemeinsamkeiten -> Systematik mittels Klassen.
+- Verhaltensbeschreibung ist häufig prozedural.
+	- Es gibt Sprachen, die durchgehend auf Objekte und Nachrichten setzen.
+	- (Nachricht ist das wichtigere Konzept).
