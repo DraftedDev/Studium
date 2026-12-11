@@ -54,14 +54,24 @@
 - Abstrakte Formel: $O(n); O(n^2); O(n^3)$.
 ## Klassifikation
 
-| **O(...)**          | **Name**       | **Beschreibung** |
-| ------------------- | -------------- | ---------------- |
-| $O(1)$              | Konstant       |                  |
-| $O(\log n)$         | Logarithmisch  |                  |
-| $O(\sqrt{ n })$     | Wurzelfunktion |                  |
-| $O(n)$              | Linear         |                  |
-| $O(n \cdot \log n)$ | n log n        |                  |
-| $O(n^2)$            | Quadratisch    |                  |
-| $O(n^3)$            | Kubisch        |                  |
-| $O(2^n)$            | Exponentiell   |                  |
-| $O(n!)$             | Faktoriell     |                  |
+| **O(...)**          | **Name**       | **Beschreibung**                                              | **Beispiel**                                                                                                        |
+| ------------------- | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| $O(1)$              | Konstant       | Konstanter Aufwand.                                           | Zugriff auf Element. Einfache Formel oder Fallunterschied.                                                          |
+| $O(\log n)$         | Logarithmisch  | Aufwand wächst konstant, wenn sich Problem verdoppelt.        | Zugriff auf Baumelement. Fallunterschied + Rekursiver Aufruf.                                                       |
+| $O(\sqrt{ n })$     | Wurzelfunktion | Aufwand verdoppelt sich, wenn Problem verfierfacht.           | -                                                                                                                   |
+| $O(n)$              | Linear         | Aufwand wächst direkt proportional.                           | Iteration über Liste.                                                                                               |
+| $O(n \cdot \log n)$ | n log n        | Aufwand wächst zwischen linear und quadratisch.               | Liste in Baum umwandeln. Gute Sortieralgorithmen.                                                                   |
+| $O(n^2)$            | Quadratisch    | Doppelte Größe -> vierfacher Aufwand.                         | Weniger gute Sortieralgorithmen-                                                                                    |
+| $O(n^3)$            | Kubisch        | Doppelte Größe -> achtfacher Aufwand.                         | Soduko-Lösung. (Acht-/N-)-Damen-Problem.                                                                            |
+| $O(2^n)$            | Exponentiell   | Aufwand verdoppelt sich, wenn das Problem um 1 größer wird.   | Entschlüsselung eines unbekannten Schlüssels. Reiseroute. Anzahl verschachtelter Schleifen: $n^\text{Schachtelung}$ |
+| $O(n!)$             | Faktoriell     | Aufwand wächst um das n-fache, wenn Problem sich um 1 erhöht. | Problem Handlungsreisenden.                                                                                         |
+## Speicheraufwand
+- Wird auch hier verwendet: $TIME(N)$; $SPACE(N)$.
+- **Beispiele:**
+	- Speicher für Listenlänge: $SPACE(1)$.
+	- Liste aller Kommunikationsverbindungen zwischen $n$ Partnern: $SPACE(n^2)$.
+	- Liste aller Sortiermöglichkeiten: $SPACE(n!)$.
+	- Liste aller Reiserouten: $SPACE(n!)$.
+# Beobachtung
+- Durch *Speichereinsatz* kann Zeitaufwand *vermindert* werden.
+- Umgekehrt auch: Kleine Geräte berechnen Daten neu, große Geräte können Daten speichern -> *Caches*.
