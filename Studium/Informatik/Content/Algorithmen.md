@@ -26,3 +26,42 @@
 - Wer *beweist*, dass der *Beweis* korrekt ist?
 - Sehr aufwendig.
 - *Implizite* Annahmen notwendig:
+	- `n % 2 == 0` setzt voraus, dass "%" und "=\="  funktionieren.
+	- Anwendungsprogramm setzt voraus, dass das Betriebssystem funktioniert.
+## Tests
+- Prüfen stichprobenartig.
+- Zeigen die *Anwesenheit*, aber nicht die *Abwesenheit* von Fehlern.
+- Probleme bei *Betriebsblindheit*.
+- Automatisierbar; Eigenes Vorgehensmodell: *Test-driven Design*.
+# Komplexität
+## Forderung
+- Lösungen sollen *wenig* Ressourcen verbrauchen:
+	- Speicher.
+	- Netzwerk.
+	- CPU.
+	- Strom.
+- Ein Algorithmus ist umso *effizienter*, je weniger Ressourcen verbraucht werden.
+## Zeitaufwand
+- Wie viel (relative) *Zeit* wird für den Algorithmus in Abhängigkeit von seinen Eingabedaten benötigt.
+- Bei der Analyse des Zeitaufwands wird von *realer Zeit* abstrahiert.
+## O-Notation
+- Um mehrfache Abhängigkeiten zu berechnen, muss man abstrahieren:
+	- Von der *realen Zeit*.
+	- Von nicht relevanten *Formelbestandteilen*.
+- Interesse liegt nur in den *Größenordnungen*.
+- Nur der *größte* Exponent ist relevant.
+- Faktoren und Summanden sind *irrelevant*.
+- Abstrakte Formel: $O(n); O(n^2); O(n^3)$.
+## Klassifikation
+
+| **O(...)**          | **Name**       | **Beschreibung** |
+| ------------------- | -------------- | ---------------- |
+| $O(1)$              | Konstant       |                  |
+| $O(\log n)$         | Logarithmisch  |                  |
+| $O(\sqrt{ n })$     | Wurzelfunktion |                  |
+| $O(n)$              | Linear         |                  |
+| $O(n \cdot \log n)$ | n log n        |                  |
+| $O(n^2)$            | Quadratisch    |                  |
+| $O(n^3)$            | Kubisch        |                  |
+| $O(2^n)$            | Exponentiell   |                  |
+| $O(n!)$             | Faktoriell     |                  |
