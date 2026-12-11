@@ -6,6 +6,7 @@
       {
         "id": "afeaed478430dfc4",
         "type": "tabs",
+        "dimension": 46.03481624758221,
         "children": [
           {
             "id": "6d9e4301be6c3d8f",
@@ -26,6 +27,7 @@
       {
         "id": "0fdc6938386c2174",
         "type": "tabs",
+        "dimension": 53.9651837524178,
         "children": [
           {
             "id": "8fe0f6081fd5969b",
@@ -235,9 +237,9 @@
   },
   "active": "6d9e4301be6c3d8f",
   "lastOpenFiles": [
-    "Informatik/Content/Algorithmen.md",
-    "Informatik/Content/Programmiersprachen.md",
     "Informatik/Notes/Notes - 12.10.2026.md",
+    "Informatik/Content/Programmiersprachen.md",
+    "Informatik/Content/Algorithmen.md",
     "Informatik/Notes/Notes - 12-03-2026.md",
     "Informatik/Notes/Notes.md",
     "Informatik/Notes/Notes - 11-19-2026.md",
