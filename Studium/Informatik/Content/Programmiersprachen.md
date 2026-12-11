@@ -5,4 +5,5 @@
 	- z.B. `2A 98 76` für "Lade 16-bit-Daten an der Speicherstelle `0x7698` in das Register HL".
 - Codes lassen sich schlecht merken -> *Kurzbezeichnungen*/*Mnemonics*.
 - Assemblersprache repräsentieren CPU-Befehle 1:1.
+- Abhängig von CPU. Fehlende Befehle müssen *nachgebildet* werden.
 #
