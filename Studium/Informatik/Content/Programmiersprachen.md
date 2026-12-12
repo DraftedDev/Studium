@@ -6,4 +6,45 @@
 - Codes lassen sich schlecht merken -> *Kurzbezeichnungen*/*Mnemonics*.
 - Assemblersprache repräsentieren CPU-Befehle 1:1.
 - Abhängig von CPU. Fehlende Befehle müssen *nachgebildet* werden.
-#
+# Problemorientierte Sprachen
+- *Unabhängig* von der CPU.
+- An menschlichen Denk- & Ausdrucksweise angepasst.
+- Bsp: Mathematische Formeln.; Formulierung von Datenstrukturen.
+- Müssen in maschinennahe Sprache *übertragen* werden.
+- Siehe *Automaten* und *formale Sprachen*.
+- Zwei Arten der Übersetzung: *Interpreter* & *Compiler*.
+## Interpreter
+- Erkennen den nächsten Befehl & führen diesen *unmittelbar* aus.
+- Komplizierter bei *Verzweigung*.
+- Ineffizient bei *Schleifen*.
+- Interpreter muss zur *Laufzeit* zur Verfügung stehen.
+- Während der *Laufzeit* kann das Programm *überwachst* & ggf. *geändert* werden.
+- Vorgehen entspricht grob dem *Simultandolmetscher*.
+## Compiler
+- *Analysieren* das ganze Programm & *übertragen* es vor Ausführung in Gänze in *Maschinensprache*.
+- Ergebnis ist ein *ausführbares Programm*.
+- Kann beliebig oft *ohne Neuübersetzung* ausgeführt werden.
+- Compiler-Software muss nur zur *Übersetzungszeit* verfügbar sein, nicht zur Laufzeit.
+- Aufwand *bis zum Start* höher.
+- *Keine Änderung* nach Übersetzung möglich.
+	- CPU muss vor Ausführung *bekannt* sein.
+## Mischformen
+- Sprache wird durch einen *Compiler* in eine *fiktive Maschinensprache* übersetzt, die dann *interpretiert* wird.
+	- z.B. Java -> Byte Code der JVM.
+- Aus dem zu interpretierendem Programm wird ein spezieller Interpreter abgeleitet: z.B. *PyPy*.
+# Sprachen
+## Imperative/Prozedurale Sprachen
+- Programm ist *Sequenz* von einzeln ausführbaren Befehlen -> *Von Neumann Architektur*.
+- Verzweigung zunächst nur `goto`, später `if`, `while`, etc.
+- Zusammenfassung von Befehlen: *Prozedur*.
+	- Parametrisierung -> *Funktionsprozeduren*.
+- Fokus auf Änderung des expliziten Zustands: *"Side Effects"*.
+- **Beispiele:**
+	- *FORTRAN* für numerische Anwendungen.
+	- *COBOL* für kaufmännische Anwendungen.
+	- *ALGOL* für (rekursive) Algorithmen.
+	- *PL/1* als Vereinigung von FORTRAN, COBOL & ALGOL.
+	- *C* für portable systemnahe SOftware.
+	- *Pascal* als Lehrsprache.
+## Objektorientierte Sprachen
+- Ursprüngliches Ziel: *Realisierung* von *Simulationen*.
