@@ -44,7 +44,7 @@
 	- *COBOL* für kaufmännische Anwendungen.
 	- *ALGOL* für (rekursive) Algorithmen.
 	- *PL/1* als Vereinigung von FORTRAN, COBOL & ALGOL.
-	- *C* für portable systemnahe SOftware.
+	- *C* für portable systemnahe Software.
 	- *Pascal* als Lehrsprache.
 ## Objektorientierte Sprachen
 - Ursprüngliches Ziel: *Realisierung* von *Simulationen*.
