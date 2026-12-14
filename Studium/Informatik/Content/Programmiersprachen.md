@@ -48,4 +48,5 @@
 	- *Pascal* als Lehrsprache.
 ## Objektorientierte Sprachen
 - Ursprüngliches Ziel: *Realisierung* von *Simulationen*.
-- *Idee:* 
+- *Idee:* Objekte, die sich gegenseitig *Nachrichten* senden & die bei Empfang einer Nachricht reagieren.
+- *Frage:* 
