@@ -49,4 +49,12 @@
 ## Objektorientierte Sprachen
 - Ursprüngliches Ziel: *Realisierung* von *Simulationen*.
 - *Idee:* Objekte, die sich gegenseitig *Nachrichten* senden & die bei Empfang einer Nachricht reagieren.
-- *Frage:* 
+- *Frage:* Ist das Verhalten der Objekte *objekt-spezifisch* oder gibt es *Gemeinsamkeiten* mehrerer Objekte.
+	- *Objekt-spezifisch:* Verhalten muss repliziert werden können.
+	- *Gemeinsamkeiten:* Systematik mittels Klassen.
+- Verhaltensbeschreibung ist häufig *prozedural*.
+- **Beispiele:**
+	- *C++* als Hybrid für systemnahe und anwendungsorientierte Programmierung.
+	- *Java* als eigene Plattform.
+	- *Python* als Erweiterung um Klassen und Objekten.
+## Deklarative Sprachen
