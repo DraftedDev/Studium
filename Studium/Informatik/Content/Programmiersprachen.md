@@ -58,3 +58,4 @@
 	- *Java* als eigene Plattform.
 	- *Python* als Erweiterung um Klassen und Objekten.
 ## Deklarative Sprachen
+- 
