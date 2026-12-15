@@ -69,4 +69,11 @@
 ## Funktionale Sprachen
 - Alles ist eine *Funktion*. Basierend auf *Lambda-Kalkül* von Alonzo Church.
 - Funktionen besitzen *Parameter* mit *Rückgabewerten*.
-- 
+- Eine Funktion liefert reproduzierbar den gleichen Wert.
+	- Keine Seiteneffekte: *Imperative Sprachen*.
+- **Beispiele:**
+	- *Haskell:* Möglichst rein funktionale Sprache.
+	- *LISP:* Alles ist eine List, die als Funktionsaufruf interpretiert werden kann.
+	- *ML (Meta Language):* Beweisparkeit.
+		- *O'Caml:* Modularisierung, Objekte.
+	- *Scala:* Java mit Funktionen als normale Werte.
