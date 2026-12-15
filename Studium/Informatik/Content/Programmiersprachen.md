@@ -58,4 +58,15 @@
 	- *Java* als eigene Plattform.
 	- *Python* als Erweiterung um Klassen und Objekten.
 ## Deklarative Sprachen
+- Beschreibung was der Zustand sein *soll*, statt *wie* man dort hin kommt.
+- System entscheidet über Reihenfolge selbst:
+	- Automatische *Nebenläufigkeit*.
+	- *Lazy Evaluation*.
+- *Varianten:*
+	- Funktionale/applikative Sprachen.
+	- Prädikative (Logik-)Sprachen.
+- **Beispiele:** HTML; SQL.
+## Funktionale Sprachen
+- Alles ist eine *Funktion*. Basierend auf *Lambda-Kalkül* von Alonzo Church.
+- Funktionen besitzen *Parameter* mit *Rückgabewerten*.
 - 
