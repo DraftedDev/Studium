@@ -69,6 +69,7 @@
 ## Funktionale Sprachen
 - Alles ist eine *Funktion*. Basierend auf *Lambda-Kalkül* von Alonzo Church.
 - Funktionen besitzen *Parameter* mit *Rückgabewerten*.
+- *Konstanten* sind Funktionen *ohne* Parameter.
 - Eine Funktion liefert reproduzierbar den gleichen Wert.
 	- Keine Seiteneffekte: *Imperative Sprachen*.
 - **Beispiele:**
