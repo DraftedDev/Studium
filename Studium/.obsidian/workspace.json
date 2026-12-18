@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mathe/Content/Basics/Integralrechnung.md",
+                "file": "Mathe/Content/Basics/Vektoren.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Integralrechnung"
+              "title": "Vektoren"
             }
           }
         ]
@@ -216,9 +216,14 @@
   },
   "active": "e44b03788d9fb8b4",
   "lastOpenFiles": [
+    "Mathe/Content/Basics/Integralrechnung.md",
+    "Mathe/Content/Basics/Vektoren.md",
+    "Integralrechnung-1797599085023.webp",
+    "Integralrechnung-1797598768974.webp",
+    "Integralrechnung-1797598573092.webp",
+    "Integralrechnung-1797598465567.webp",
     "Integralrechnung-1797598312010.webp",
     "Mathe/Content/Basics/Differentialrechnung.md",
-    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Content/Taylorreihen.md",
     "Informatik/Notes/Notes - 12-17-2026.md",
     "Informatik/Content/Programmiersprachen.md",
@@ -248,12 +253,7 @@
     "Mathe/Content/Basics/Ungleichungen & Beträge.md",
     "Mathe/Content/Basics/Trigonometrische Funktionen.md",
     "Mathe/Formelsammlung.pdf",
-    "Mathe/Assets/Reelle Funktionen-1794828640726.webp",
-    "Einführung KI/Assets/Notes - 11-19-2026-1795680950781.webp",
     "Excalidraw",
-    "Informatik/Assets/Notes - 11-12-2026-1795072359876.webp",
-    "Informatik/Assets/Notes - 11-12-2026-1795072357299.webp",
-    "Informatik/Assets/Notes - 11-12-2026-1795072341920.webp",
     "Einführung KI/Tasks",
     "Arbeitstechniken/Tasks",
     "Einführung KI/Tasks/Team-Projekt",
