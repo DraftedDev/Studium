@@ -13,8 +13,14 @@ $$
 \int^b_{a}f(x)dx = \lim_{ n \to \infty } \left( \sum_{k=0}^{n-1}{f(x) \cdot \Delta x} \right) \\ \\
 \Delta x = \frac{b-a}{n}, \quad x_{k} = a + k \cdot \Delta x
 $$
-
 Heißt "bestimmtes Integral von $f(x)$ über $[a,b]$".
+
+---
+$$
+I_{a}: [a,b] \to R \\ \\
+I_{a}(x) = \int^x_{a}f(t)dt
+$$
+=> "Integralfunktion von $f(x)$".
 # Eigenschaften
 ## Konstanten
 $$
@@ -33,8 +39,33 @@ $$
 \int^b_{a} f(x)dx = -\int^a_{b} f(x)dx
 $$
 # Stammfunktionen
+## Definition
+$F(X)$ heißt "Stammfunktion" von $f(x)$, falls $F'(x) = f(x)$.
+
+**Satz:** $F(x)$ stammt von $f(x)$ => $F(x) + C$ auch, $C \in \mathbb{R}$.
+
+**Hauptsatz der Differential- & Integralrechnung:**
 $$
-I_{a}: [a,b] \to R \\ \\
-I_{a}(x) = \int^x_{a}f(t)dt
+\int^b_{a}f(x)dx = [F(x)]^b_{a} = F(b) - F(a) \\ \\
+\text{ F(x) ist Stammfunktion von f(x) } 
 $$
-=> "Integralfunktion von $f(x)$".
+## Speziell
+
+| $f(x)$                 | $F(X)$                 |
+| ---------------------- | ---------------------- |
+| $x^n$, $n \neq -1$     | $\frac{1}{x+1}x^{n+1}$ |
+| $x^{-1} = \frac{1}{x}$ | $\ln(x)$               |
+| $e^x$                  | $e^x$                  |
+| $\sin(x)$              | $-\cos(x)$             |
+| $\cos(x)$              | $\sin(x)$              |
+## Lineare Substitution
+$F(x)$ ist Stammfunktion von $f(x)$ mit $c,d \in \mathbb{R}$.
+$$
+\int^b_{a} f(cx+d)dx = \left[ \frac{1}{C} F(cx+d) \right]^b_{a}
+$$
+# Flächeninhalte
+## Parabel
+![[Integralrechnung-1797598312010.webp|203]]
+$$
+A = \int^1_{0} 1 - x^2 dx = \left[ x - \frac{1}{3}x^3 \right]_{0}^1
+$$
