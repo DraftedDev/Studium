@@ -91,9 +91,9 @@ Falls $\vec{a}$ oder $\vec{b}$ gleich $0$, setzte $\vec{a} \cdot \vec{b} = 0$.
 *Damit:*
 $$
 \vec{a} = \vec{a_{s}} + \vec{a_{n}} \quad | \cdot \vec{s} \\
-\vec{a} \cdot \vec{s} = \vec{a_{s}} \cdot \vec{s} + \vec{a_{n}} \cdot \vec{s} 
+\vec{a} \cdot \vec{s} = \vec{a_{s}} \cdot \vec{s} + \vec{a_{n}} \cdot \vec{s} \\ \\
+\implies  \vec{a} \cdot \vec{s} = \lambda |\vec{s}|^2 \implies \lambda = \frac{\vec{a} \cdot \vec{s}}{|\vec{s}|^2}
 $$
-
 **Satz:** $\vec{s} \neq \vec{0}$; gegeben $\vec{a}$. Dann ist $\vec{a} + \vec{a_{s}} + \vec{a_{n}}, \quad \vec{a_{s}} \parallel \vec{s}, \quad \vec{a_{n}} \perp \vec{s}$ mit:
 $$
 \vec{a_{s}} = \left( \frac{\vec{a} \cdot \vec{s}}{|\vec{s}|^2} \right) \cdot \vec{s}; \quad \vec{a_{n}} = \vec{a} - \vec{a_{s}}

@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5e1266725692dee7",
+        "id": "0de9a7ca676f5754",
         "type": "tabs",
         "children": [
           {
-            "id": "e44b03788d9fb8b4",
+            "id": "9d8a49ff0b9f70ff",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mathe/Content/Basics/Vektoren.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Vektoren"
+              "title": "New tab"
             }
           }
         ]
@@ -93,8 +89,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 292.63584899902344,
-    "collapsed": true
+    "width": 292.63584899902344
   },
   "right": {
     "id": "7a3ad9e6d4410e2a",
@@ -214,17 +209,17 @@
       "obsidian-trash-explorer:Open trash explorer": false
     }
   },
-  "active": "e44b03788d9fb8b4",
+  "active": "ad1498db2f8997a5",
   "lastOpenFiles": [
-    "Vektoren-1797604392099.webp",
-    "Vektoren-1797604374481.webp",
-    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Content/Basics/Vektoren.md",
-    "Integralrechnung-1797599085023.webp",
-    "Integralrechnung-1797598768974.webp",
-    "Integralrechnung-1797598573092.webp",
-    "Integralrechnung-1797598465567.webp",
-    "Integralrechnung-1797598312010.webp",
+    "Mathe/Assets/Vektoren-1797604392099.webp",
+    "Mathe/Assets/Vektoren-1797604374481.webp",
+    "Mathe/Content/Basics/Integralrechnung.md",
+    "Mathe/Assets/Integralrechnung-1797599085023.webp",
+    "Mathe/Assets/Integralrechnung-1797598768974.webp",
+    "Mathe/Assets/Integralrechnung-1797598573092.webp",
+    "Mathe/Assets/Integralrechnung-1797598465567.webp",
+    "Mathe/Assets/Integralrechnung-1797598312010.webp",
     "Mathe/Content/Basics/Differentialrechnung.md",
     "Mathe/Content/Taylorreihen.md",
     "Informatik/Notes/Notes - 12-17-2026.md",
@@ -242,7 +237,6 @@
     "Informatik/Assets/Notes - 12.10.2026-1796887446412.webp",
     "Informatik/Assets/Notes - 12.10.2026-1796887382643.webp",
     "Informatik/Assets/Notes - 12-03-2026-1796289187319.webp",
-    "Informatik/Assets/Notes - 12-03-2026-1796289112079.webp",
     "Informatik/Content/Automatentheorie.md",
     "Informatik/Content/Netzwerkarchitektur.md",
     "Einführung KI/Tasks/Team-Projekt/Hausarbeit.md",
