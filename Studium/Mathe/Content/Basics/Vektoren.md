@@ -98,3 +98,11 @@ $$
 $$
 \vec{a_{s}} = \left( \frac{\vec{a} \cdot \vec{s}}{|\vec{s}|^2} \right) \cdot \vec{s}; \quad \vec{a_{n}} = \vec{a} - \vec{a_{s}}
 $$
+# Kreuzprodukt / Vektorprodukt
+=> **Nur im $\mathbb{R}^3$**
+## Definition
+$\vec{a},\vec{b} \in \mathbb{R}^3, \quad \vec{a},\vec{b} \neq \vec{0}, \quad \vec{a} \neq \lambda \vec{b} \quad$ für ein $\lambda \in \mathbb{R}$.
+
+Der Vektor $\vec{a} \times \vec{b} \in \mathbb{R}^3$ heißt *"Vektorprodukt"*, falls gilt:
+1. $\vec{a} \times \vec{b} \perp \vec{a}$ und $\vec{a} \times \vec{b} \perp \vec{b}$.
+2. $|\vec{a} \times \vec{b}| =$ Fläche des von $\vec{a}$ und $\vec{b}$ aufgespannten Parallelogramms.

@@ -11,10 +11,17 @@
             "id": "9d8a49ff0b9f70ff",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Mathe/Content/Basics/Vektoren.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Vektoren"
             }
           }
         ]
@@ -209,12 +216,12 @@
       "obsidian-trash-explorer:Open trash explorer": false
     }
   },
-  "active": "ad1498db2f8997a5",
+  "active": "9d8a49ff0b9f70ff",
   "lastOpenFiles": [
+    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Content/Basics/Vektoren.md",
     "Mathe/Assets/Vektoren-1797604392099.webp",
     "Mathe/Assets/Vektoren-1797604374481.webp",
-    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Assets/Integralrechnung-1797599085023.webp",
     "Mathe/Assets/Integralrechnung-1797598768974.webp",
     "Mathe/Assets/Integralrechnung-1797598573092.webp",
