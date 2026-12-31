@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mathe/Content/Basics/Vektoren.md",
+                "file": "Mathe/Content/Komplexe Zahlen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Vektoren"
+              "title": "Komplexe Zahlen"
             }
           }
         ]
@@ -96,7 +96,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 292.63584899902344
+    "width": 292.63584899902344,
+    "collapsed": true
   },
   "right": {
     "id": "7a3ad9e6d4410e2a",
@@ -218,8 +219,9 @@
   },
   "active": "9d8a49ff0b9f70ff",
   "lastOpenFiles": [
-    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Content/Basics/Vektoren.md",
+    "Mathe/Content/Komplexe Zahlen.md",
+    "Mathe/Content/Basics/Integralrechnung.md",
     "Mathe/Assets/Vektoren-1797604392099.webp",
     "Mathe/Assets/Vektoren-1797604374481.webp",
     "Mathe/Assets/Integralrechnung-1797599085023.webp",

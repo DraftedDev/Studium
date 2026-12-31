@@ -103,6 +103,58 @@ $$
 ## Definition
 $\vec{a},\vec{b} \in \mathbb{R}^3, \quad \vec{a},\vec{b} \neq \vec{0}, \quad \vec{a} \neq \lambda \vec{b} \quad$ für ein $\lambda \in \mathbb{R}$.
 
-Der Vektor $\vec{a} \times \vec{b} \in \mathbb{R}^3$ heißt *"Vektorprodukt"*, falls gilt:
+Der Vektor $\vec{a} \times \vec{b} \in \mathbb{R}^3$ heißt *"Vektorprodukt"* und es gilt:
 1. $\vec{a} \times \vec{b} \perp \vec{a}$ und $\vec{a} \times \vec{b} \perp \vec{b}$.
 2. $|\vec{a} \times \vec{b}| =$ Fläche des von $\vec{a}$ und $\vec{b}$ aufgespannten Parallelogramms.
+3. $\vec{a}, \vec{b}, \quad \vec{a} \times \vec{b}$  bilden ein "Rechtssystem", d.h. es gilt die "Rechte-Hand-Regel".
+	=> $\vec{a} = \text{Daumen}, \quad \vec{b} = \text{Zeigefinger}, \quad \vec{a} \times \vec{b} = \text{Mittelfinger}$
+Falls $\vec{a} = \vec{0}$ oder $\vec{b} = \vec{0}$ oder $\vec{a} = \lambda \vec{b}$, setze $\vec{a} \times \vec{b} = \vec{0}$.
+## Rechenregeln
+1. $\vec{a} \times \vec{b} = -(\vec{b} \times \vec{a})$ - nicht kommutativ.
+2. $(\lambda \vec{a}) \times \vec{b} = \lambda (\vec{a} \times \vec{b}) = \vec{a} \times (\lambda \vec{b})$
+3. $\vec{a} \times (\vec{b} + \vec{c}) = \vec{a} \times \vec{b} + \vec{a} \times \vec{c}$ - distributiv.
+4. $(\vec{a} \times \vec{b}) \times \vec{c} \neq \vec{a} \times (\vec{b} \times \vec{c})$ - nicht assoziativ.
+## Berechnung
+$$
+\begin{pmatrix}
+a_{1} \\ a_{2} \\ a_{3}
+\end{pmatrix}
+\times
+\begin{pmatrix}
+b_{1} \\ b_{2} \\ b_{3}
+\end{pmatrix}
+=
+\begin{pmatrix}
+\begin{pmatrix}
+a_{1} \\ 0 \\ 0
+\end{pmatrix} + \begin{pmatrix}
+0 \\ a_{2} \\ 0
+\end{pmatrix} + \begin{pmatrix}
+0 \\ 0 \\ a_{3}
+\end{pmatrix}
+\end{pmatrix}
+\times
+\begin{pmatrix}
+\begin{pmatrix}
+b_{1} \\ 0 \\ 0
+\end{pmatrix} + \begin{pmatrix}
+0 \\ b_{2} \\ 0
+\end{pmatrix} + \begin{pmatrix}
+0 \\ 0 \\ b_{3}
+\end{pmatrix}
+\end{pmatrix}
+\\ \\
+\begin{pmatrix}
+a_{1} \\ a_{2} \\ a_{3}
+\end{pmatrix}
+\times
+\begin{pmatrix}
+b_{1} \\ b_{2} \\ b_{3}
+\end{pmatrix}
+=
+\begin{pmatrix}
+a_{2}b_{3}-a_{3}b_{2} \\
+a_{3}b_{1}-a_{1}b_{3} \\
+a_{1}b_{2}-a_{2}b_{1}
+\end{pmatrix}
+$$
